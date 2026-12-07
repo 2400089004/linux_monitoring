@@ -1,0 +1,111 @@
+2026-12-07 11:53:33 [INFO] ========== MONITORING STARTED ==========
+2026-12-07 11:53:33 [INFO] Start reading Disk Storage
+2026-12-07 11:53:33 [INFO] Total disk Space is 209954 
+2026-12-07 11:53:33 [INFO] Start reading Disk_consume
+2026-12-07 11:53:33 [INFO] Total Consumed Space is 23726 
+2026-12-07 11:53:33 [INFO] Avaliable Disk Space: 205
+2026-12-07 11:53:33 [INFO] ------------top_3-------------
+2026-12-07 11:53:33 [INFO] Completed process the top 3 of disk space/Used_space/Available_space
+2026-12-07 11:53:33 [INFO] start the Process the task
+2026-12-07 11:53:33 [INFO] ========== MONITORING COMPLETED ==========
+2026-12-07 11:53:33,577 - __main__ - INFO - ---------------------------------------- Starting Linux System Monitoring Script ----------------------------------------
+2026-12-07 11:53:33,582 - __main__ - INFO - Collecting CPU and memory details
+2026-12-07 11:53:33,582 - __main__ - DEBUG - Parsed metric: System Information -> up = 33
+2026-12-07 11:53:33,582 - __main__ - DEBUG - Parsed metric: System Information -> days = 8
+2026-12-07 11:53:33,582 - __main__ - DEBUG - Parsed metric: System Information -> users = 2
+2026-12-07 11:53:33,582 - __main__ - DEBUG - Parsed metric: Tasks -> total = 188
+2026-12-07 11:53:33,582 - __main__ - DEBUG - Parsed metric: Tasks -> running = 1
+2026-12-07 11:53:33,582 - __main__ - DEBUG - Parsed metric: Tasks -> sleeping = 187
+2026-12-07 11:53:33,582 - __main__ - DEBUG - Parsed metric: Tasks -> stopped = 0
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: Tasks -> zombie = 0
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> us = 4.5
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> sy = 4.5
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> ni = 0.0
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> id = 90.9
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> wa = 0.0
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> hi = 0.0
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> si = 0.0
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> st = 0.0
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: MiB Mem -> total = 7775.4
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: MiB Mem -> free = 872.6
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: MiB Mem -> used = 4464.5
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: MiB Mem -> buff/cache = 2740.9
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: MiB Swap -> total = 619.5
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: MiB Swap -> free = 619.2
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: MiB Swap -> used = 0.3
+2026-12-07 11:53:33,583 - __main__ - DEBUG - Parsed metric: MiB Swap -> available_Mem = 3310.9
+2026-12-07 11:53:33,583 - __main__ - INFO - Monitoring data saved successfully
+2026-12-07 11:56:55 [INFO] ========== MONITORING STARTED ==========
+2026-12-07 11:56:55 [INFO] Start reading Disk Storage
+2026-12-07 11:56:55 [INFO] Total disk Space is 209954 
+2026-12-07 11:56:55 [INFO] Start reading Disk_consume
+2026-12-07 11:56:55 [INFO] Total Consumed Space is 23726 
+2026-12-07 11:56:55 [INFO] Avaliable Disk Space: 205
+2026-12-07 11:56:55 [INFO] ------------top_3-------------
+2026-12-07 11:56:55 [INFO] Completed process the top 3 of disk space/Used_space/Available_space
+2026-12-07 11:56:55 [INFO] start the Process the task
+2026-12-07 11:56:55 [INFO] ========== MONITORING COMPLETED ==========
+2026-12-07 11:56:56,056 - __main__ - INFO - ---------------------------------------- Starting Linux System Monitoring Script ----------------------------------------
+2026-12-07 11:56:56,061 - __main__ - INFO - Collecting CPU and memory details
+2026-12-07 11:56:56,061 - __main__ - DEBUG - Parsed metric: System Information -> up = 56
+2026-12-07 11:56:56,061 - __main__ - DEBUG - Parsed metric: System Information -> days = 8
+2026-12-07 11:56:56,061 - __main__ - DEBUG - Parsed metric: System Information -> users = 2
+2026-12-07 11:56:56,061 - __main__ - DEBUG - Parsed metric: Tasks -> total = 186
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: Tasks -> running = 1
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: Tasks -> sleeping = 185
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: Tasks -> stopped = 0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: Tasks -> zombie = 0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> us = 0.0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> sy = 0.0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> ni = 0.0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> id = 100.0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> wa = 0.0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> hi = 0.0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> si = 0.0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> st = 0.0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: MiB Mem -> total = 7775.4
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: MiB Mem -> free = 872.5
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: MiB Mem -> used = 4464.5
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: MiB Mem -> buff/cache = 2741.0
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: MiB Swap -> total = 619.5
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: MiB Swap -> free = 619.2
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: MiB Swap -> used = 0.3
+2026-12-07 11:56:56,062 - __main__ - DEBUG - Parsed metric: MiB Swap -> available_Mem = 3310.9
+2026-12-07 11:56:56,062 - __main__ - INFO - Monitoring data saved successfully
+2026-12-07 11:57:22 [INFO] ========== MONITORING STARTED ==========
+2026-12-07 11:57:22 [INFO] Start reading Disk Storage
+2026-12-07 11:57:22 [INFO] Total disk Space is 209954 
+2026-12-07 11:57:22 [INFO] Start reading Disk_consume
+2026-12-07 11:57:22 [INFO] Total Consumed Space is 23726 
+2026-12-07 11:57:22 [INFO] Avaliable Disk Space: 205
+2026-12-07 11:57:22 [INFO] ------------top_3-------------
+2026-12-07 11:57:22 [INFO] Completed process the top 3 of disk space/Used_space/Available_space
+2026-12-07 11:57:22 [INFO] start the Process the task
+2026-12-07 11:57:22 [INFO] ========== MONITORING COMPLETED ==========
+2026-12-07 11:57:23,097 - __main__ - INFO - ---------------------------------------- Starting Linux System Monitoring Script ----------------------------------------
+2026-12-07 11:57:23,101 - __main__ - INFO - Collecting CPU and memory details
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: System Information -> up = 23
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: System Information -> days = 8
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: System Information -> users = 2
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: Tasks -> total = 183
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: Tasks -> running = 1
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: Tasks -> sleeping = 182
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: Tasks -> stopped = 0
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: Tasks -> zombie = 0
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> us = 14.3
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> sy = 4.8
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> ni = 0.0
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> id = 81.0
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> wa = 0.0
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> hi = 0.0
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> si = 0.0
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: %Cpu(s) -> st = 0.0
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: MiB Mem -> total = 7775.4
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: MiB Mem -> free = 869.6
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: MiB Mem -> used = 4467.4
+2026-12-07 11:57:23,102 - __main__ - DEBUG - Parsed metric: MiB Mem -> buff/cache = 2741.0
+2026-12-07 11:57:23,103 - __main__ - DEBUG - Parsed metric: MiB Swap -> total = 619.5
+2026-12-07 11:57:23,103 - __main__ - DEBUG - Parsed metric: MiB Swap -> free = 619.2
+2026-12-07 11:57:23,103 - __main__ - DEBUG - Parsed metric: MiB Swap -> used = 0.3
+2026-12-07 11:57:23,103 - __main__ - DEBUG - Parsed metric: MiB Swap -> available_Mem = 3307.9
+2026-12-07 11:57:23,103 - __main__ - INFO - Monitoring data saved successfully

@@ -1,0 +1,169 @@
+About Disk Space on GB
+
+Space = 205
+Consumed = 23
+Available = 181
+Top 3 performaces
+
+Top 3 total disk space:
+
+Space = [98G /dev/nvme1n1 /data
+96G /dev/root /
+3.8G tmpfs /tmp]
+
+Top 3 used disk space:
+
+Consumed = [23G /dev/root /
+164M /dev/nvme0n1p13 /boot
+6.3M /dev/nvme0n1p15 /boot/efi]
+
+Top 3 available disk space:
+
+Available = [93G /dev/nvme1n1 /data
+74G /dev/root /
+3.8G tmpfs /tmp]
+
+processors based on CPU
+
+Rank: 1
+CPU: 0.9%
+Memory: 18.7%
+PID: 
+Command: java -Xmx1G -Xms1G -server -XX:+UseG1GC -XX:MaxGCPauseMillis=20 -XX:InitiatingHeapOccupancyPercent=35 -XX:+ExplicitGCInvokesConcurrent -XX:MaxInlineLevel=15 -Djava.awt.headless=true -Xlog:gc*:file=/var/log/kafka/kafkaServer-gc.log:time,tags:filecount=10,filesize=100M -Dcom.sun.management.jmxremote=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dkafka.logs.dir=/var/log/kafka -Dlog4j.configuration=file:/etc/kafka/log4j.properties -cp /usr/bin/../share/java/kafka/*:/usr/bin/../share/java/confluent-telemetry/* kafka.Kafka /etc/kafka/kafka.properties
+-----------------------------\n
+Rank: 2
+CPU: 0.7%
+Memory: 6.3%
+PID: 
+Command: /home/ubuntu/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node --dns-result-order=ipv4first /home/ubuntu/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+-----------------------------\n
+Rank: 3
+CPU: 0.3%
+Memory: 11.8%
+PID: 
+Command: java -Xms512M -Xmx1G -server -XX:+UseG1GC -XX:MaxGCPauseMillis=20 -XX:InitiatingHeapOccupancyPercent=35 -XX:+ExplicitGCInvokesConcurrent -XX:MaxInlineLevel=15 -Djava.awt.headless=true -Dcom.sun.management.jmxremote=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dkafka.logs.dir=/var/log/kafka -Dlog4j.configuration=file:/etc/kafka/connect-log4j.properties -cp /etc/kafka-connect/jars/*:/usr/share/java/kafka/*:/usr/share/java/confluent-common/*:/usr/share/java/kafka-serde-tools/*:/usr/share/java/monitoring-interceptors/*:/usr/bin/../share/java/kafka/*:/usr/bin/../share/java/confluent-telemetry/* org.apache.kafka.connect.cli.ConnectDistributed /etc/kafka-connect/kafka-connect.properties
+-----------------------------\n
+Rank: 4
+CPU: 0.2%
+Memory: 3.5%
+PID: 
+Command: java -Xmx512M -server -XX:+UseG1GC -XX:MaxGCPauseMillis=20 -XX:InitiatingHeapOccupancyPercent=35 -XX:+ExplicitGCInvokesConcurrent -Djava.awt.headless=true -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dschema-registry.log.dir=/usr/bin/../logs -Dlog4j.configuration=file:/etc/schema-registry/log4j.properties -cp :/usr/bin/../package-schema-registry/target/kafka-schema-registry-package-*-development/share/java/schema-registry/*:/usr/bin/../share/java/confluent-security/schema-registry/*:/usr/bin/../share/java/schema-registry-plugins/*:/usr/bin/../share/java/confluent-common/*:/usr/bin/../share/java/confluent-telemetry/*:/usr/bin/../share/java/rest-utils/*:/usr/bin/../share/java/schema-registry/* io.confluent.kafka.schemaregistry.rest.SchemaRegistryMain /etc/schema-registry/schema-registry.properties
+-----------------------------\n
+Rank: 5
+CPU: 0.1%
+Memory: 0.1%
+PID: 
+Command: /home/ubuntu/.vscode-server/code-fd90a6deb021003d28f232fd2199a70348aa3d28 command-shell --cli-data-dir /home/ubuntu/.vscode-server/cli --parent-process-id 1146529 --on-host=127.0.0.1 --on-port
+-----------------------------\n
+processors based on Memory
+
+Rank: 1
+CPU: 0.9%
+Memory: 18.7%
+PID: 3531
+Command: java -Xmx1G -Xms1G -server -XX:+UseG1GC -XX:MaxGCPauseMillis=20 -XX:InitiatingHeapOccupancyPercent=35 -XX:+ExplicitGCInvokesConcurrent -XX:MaxInlineLevel=15 -Djava.awt.headless=true -Xlog:gc*:file=/var/log/kafka/kafkaServer-gc.log:time,tags:filecount=10,filesize=100M -Dcom.sun.management.jmxremote=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dkafka.logs.dir=/var/log/kafka -Dlog4j.configuration=file:/etc/kafka/log4j.properties -cp /usr/bin/../share/java/kafka/*:/usr/bin/../share/java/confluent-telemetry/* kafka.Kafka /etc/kafka/kafka.properties
+--------------------------------------------
+Rank: 2
+CPU: 0.3%
+Memory: 11.8%
+PID: 65816
+Command: java -Xms512M -Xmx1G -server -XX:+UseG1GC -XX:MaxGCPauseMillis=20 -XX:InitiatingHeapOccupancyPercent=35 -XX:+ExplicitGCInvokesConcurrent -XX:MaxInlineLevel=15 -Djava.awt.headless=true -Dcom.sun.management.jmxremote=true -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dkafka.logs.dir=/var/log/kafka -Dlog4j.configuration=file:/etc/kafka/connect-log4j.properties -cp /etc/kafka-connect/jars/*:/usr/share/java/kafka/*:/usr/share/java/confluent-common/*:/usr/share/java/kafka-serde-tools/*:/usr/share/java/monitoring-interceptors/*:/usr/bin/../share/java/kafka/*:/usr/bin/../share/java/confluent-telemetry/* org.apache.kafka.connect.cli.ConnectDistributed /etc/kafka-connect/kafka-connect.properties
+--------------------------------------------
+Rank: 3
+CPU: 0.7%
+Memory: 6.3%
+PID: 1146570
+Command: /home/ubuntu/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node --dns-result-order=ipv4first /home/ubuntu/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+--------------------------------------------
+Rank: 4
+CPU: 0.1%
+Memory: 4.9%
+PID: 3728
+Command: java --add-opens java.rmi/javax.rmi.ssl=ALL-UNNAMED -jar kafka-ui-api.jar
+--------------------------------------------
+Rank: 5
+CPU: 0.2%
+Memory: 3.5%
+PID: 3628
+Command: java -Xmx512M -server -XX:+UseG1GC -XX:MaxGCPauseMillis=20 -XX:InitiatingHeapOccupancyPercent=35 -XX:+ExplicitGCInvokesConcurrent -Djava.awt.headless=true -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dschema-registry.log.dir=/usr/bin/../logs -Dlog4j.configuration=file:/etc/schema-registry/log4j.properties -cp :/usr/bin/../package-schema-registry/target/kafka-schema-registry-package-*-development/share/java/schema-registry/*:/usr/bin/../share/java/confluent-security/schema-registry/*:/usr/bin/../share/java/schema-registry-plugins/*:/usr/bin/../share/java/confluent-common/*:/usr/bin/../share/java/confluent-telemetry/*:/usr/bin/../share/java/rest-utils/*:/usr/bin/../share/java/schema-registry/* io.confluent.kafka.schemaregistry.rest.SchemaRegistryMain /etc/schema-registry/schema-registry.properties
+--------------------------------------------
+{
+    "Architecture": "x86_64",
+    "CPU op-mode(s)": "32-bit, 64-bit",
+    "Address sizes": "46 bits physical, 48 bits virtual",
+    "Byte Order": "Little Endian",
+    "CPU(s)": "2",
+    "On-line CPU(s) list": "0,1",
+    "Vendor ID": "GenuineIntel",
+    "Model name": "Intel(R) Xeon(R) Platinum 8488C",
+    "CPU family": "6",
+    "Model": "143",
+    "Thread(s) per core": "2",
+    "Core(s) per socket": "1",
+    "Socket(s)": "1",
+    "Stepping": "8",
+    "BogoMIPS": "4800.00",
+    "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 wbnoinvd ida arat avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq rdpid cldemote movdiri movdir64b md_clear serialize amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities",
+    "Hypervisor vendor": "KVM",
+    "Virtualization type": "full",
+    "L1d cache": "48 KiB (1 instance)",
+    "L1i cache": "32 KiB (1 instance)",
+    "L2 cache": "2 MiB (1 instance)",
+    "L3 cache": "105 MiB (1 instance)",
+    "NUMA node(s)": "1",
+    "NUMA node0 CPU(s)": "0,1",
+    "Vulnerability Gather data sampling": "Not affected",
+    "Vulnerability Ghostwrite": "Not affected",
+    "Vulnerability Indirect target selection": "Not affected",
+    "Vulnerability Itlb multihit": "Not affected",
+    "Vulnerability L1tf": "Not affected",
+    "Vulnerability Mds": "Not affected",
+    "Vulnerability Meltdown": "Not affected",
+    "Vulnerability Mmio stale data": "Not affected",
+    "Vulnerability Old microcode": "Not affected",
+    "Vulnerability Reg file data sampling": "Not affected",
+    "Vulnerability Retbleed": "Not affected",
+    "Vulnerability Spec rstack overflow": "Not affected",
+    "Vulnerability Spec store bypass": "Mitigation; Speculative Store Bypass disabled via prctl",
+    "Vulnerability Spectre v1": "Mitigation; usercopy/swapgs barriers and __user pointer sanitization",
+    "Vulnerability Spectre v2": "Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S",
+    "Vulnerability Srbds": "Not affected",
+    "Vulnerability Tsa": "Not affected",
+    "Vulnerability Tsx async abort": "Not affected",
+    "Vulnerability Vmscape": "Not affected",
+    "System Information": {
+        "up": "23",
+        "days": "8",
+        "users": "2"
+    },
+    "Tasks": {
+        "total": "183",
+        "running": "1",
+        "sleeping": "182",
+        "stopped": "0",
+        "zombie": "0"
+    },
+    "%Cpu(s)": {
+        "us": "14.3",
+        "sy": "4.8",
+        "ni": "0.0",
+        "id": "81.0",
+        "wa": "0.0",
+        "hi": "0.0",
+        "si": "0.0",
+        "st": "0.0"
+    },
+    "MiB Mem": {
+        "total": "7775.4",
+        "free": "869.6",
+        "used": "4467.4",
+        "buff/cache": "2741.0"
+    },
+    "MiB Swap": {
+        "total": "619.5",
+        "free": "619.2",
+        "used": "0.3",
+        "available_Mem": "3307.9"
+    }
+}
+
