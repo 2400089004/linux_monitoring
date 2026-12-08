@@ -109,3 +109,5 @@
 2026-12-07 11:57:23,103 - __main__ - DEBUG - Parsed metric: MiB Swap -> used = 0.3
 2026-12-07 11:57:23,103 - __main__ - DEBUG - Parsed metric: MiB Swap -> available_Mem = 3307.9
 2026-12-07 11:57:23,103 - __main__ - INFO - Monitoring data saved successfully
+2026-12-07 09:51:32,287 - __main__ - INFO - ---------------------------------------- Starting Linux System Monitoring Script ----------------------------------------
+2026-12-07 09:51:32,313 - __main__ - INFO - Monitoring data saved successfully
