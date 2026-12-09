@@ -17,5 +17,5 @@ COPY cpu.py .
 COPY linux.sh .
 
 RUN chmod +x main.sh linux.sh
-ENTRYPOINT["bash","main.sh"]
-cmd["/app"]
+ENTRYPOINT ["bash", "main.sh"]
+cmd ["/app"]
